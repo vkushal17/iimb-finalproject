@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="fusionLogoTitle">
+  <title id="fusionLogoTitle">Fusion Unisex Salon Logo</title>
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#1e1c17"/>
+      <stop offset="65%" stop-color="#0e0d0b"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9e395"/>
+      <stop offset="35%" stop-color="#d4af37"/>
+      <stop offset="70%" stop-color="#b88922"/>
+      <stop offset="100%" stop-color="#f4d678"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fce9a6"/>
+      <stop offset="100%" stop-color="#c49428"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Circular Crest -->
+  <circle cx="250" cy="250" r="242" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="7"/>
+  <circle cx="250" cy="250" r="228" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-opacity="0.55"/>
+
+  <!-- Stylized Female & Male Profiles Inspired by Fusion Emblem -->
+  <g transform="translate(250, 148)" fill="url(#goldSoft)">
+    <!-- Female Silhouette (Left) -->
+    <path d="M-86,-36
+             C-94,-55 -78,-78 -54,-78
+             C-36,-78 -28,-62 -30,-48
+             C-18,-44 -14,-28 -16,-14
+             C-5,-2 4,14 14,22
+             C-2,24 -14,16 -22,6
+             C-18,22 -8,36 6,44
+             C-14,44 -28,32 -36,16
+             C-40,30 -54,40 -74,40
+             C-60,30 -52,18 -54,6
+             C-58,8 -63,7 -65,2
+             C-72,2 -75,-4 -72,-9
+             C-78,-12 -79,-18 -75,-22
+             C-82,-24 -86,-30 -86,-36 Z"
+          opacity="0.96"/>
+    <!-- Female Face Cutout Detail -->
+    <path d="M-71,-48
+             C-77,-42 -77,-31 -74,-24
+             C-79,-21 -79,-16 -74,-14
+             C-76,-10 -73,-6 -68,-6
+             C-66,-2 -62,0 -57,-1
+             C-54,-8 -54,-18 -58,-26
+             C-50,-32 -48,-46 -56,-54
+             C-62,-56 -68,-52 -71,-48 Z"
+          fill="#0d0c0a"/>
+    <!-- Female Earring & Eye Accent -->
+    <circle cx="-55" cy="-16" r="2.4" fill="url(#goldGrad)"/>
+    <path d="M-70,-35 Q-65,-38 -61,-34" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Male Silhouette with Pompadour, Sunglasses & Beard (Right) -->
+    <!-- Pompadour Hair & Head -->
+    <path d="M-12,-66
+             C-14,-84 4,-96 28,-94
+             C42,-93 52,-86 58,-90
+             C56,-81 48,-76 54,-70
+             C49,-64 46,-56 44,-46
+             L48,-36
+             C52,-28 50,-22 45,-20
+             L48,-11
+             C47,-6 43,-4 38,-4
+             C42,4 44,18 39,29
+             C32,42 18,48 4,44
+             C-8,40 -16,30 -22,22
+             C-14,18 -10,10 -12,0
+             C-18,-6 -22,-18 -20,-32
+             C-18,-46 -12,-58 -12,-66 Z"/>
+    <!-- Face & Cheek Cutout -->
+    <path d="M-4,-52
+             C6,-58 26,-56 36,-48
+             C42,-42 42,-32 40,-24
+             C34,-24 26,-22 18,-18
+             C10,-15 4,-16 -2,-20
+             C-8,-25 -10,-38 -4,-52 Z"
+          fill="#0d0c0a"/>
+    <!-- Sunglasses -->
+    <path d="M-6,-42 L43,-42 L41,-31 C38,-27 28,-27 23,-32 L17,-36 L10,-32 C4,-27 -4,-28 -6,-33 Z"
+          fill="url(#goldGrad)"/>
+    <!-- Mustache & Ear Detail -->
+    <path d="M-6,-26 C-9,-28 -12,-24 -10,-19 C-8,-15 -4,-15 -2,-18" fill="url(#goldGrad)"/>
+    <path d="M18,-10 Q30,-14 38,-8 Q31,-3 18,-6 Z" fill="#0d0c0a"/>
+  </g>
+
+  <!-- Five Stars -->
+  <g transform="translate(250, 214)" fill="url(#goldGrad)">
+    <polygon points="-56,-6 -54,-1 -49,-1 -53,2 -51,7 -56,4 -61,7 -59,2 -63,-1 -58,-1"/>
+    <polygon points="-28,-6 -26,-1 -21,-1 -25,2 -23,7 -28,4 -33,7 -31,2 -35,-1 -30,-1"/>
+    <polygon points="0,-7 2,-1 8,-1 3,3 5,9 0,5 -5,9 -3,3 -8,-1 -2,-1"/>
+    <polygon points="28,-6 30,-1 35,-1 31,2 33,7 28,4 23,7 25,2 21,-1 26,-1"/>
+    <polygon points="56,-6 58,-1 63,-1 59,2 61,7 56,4 51,7 53,2 49,-1 54,-1"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="250" y="294" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="88" font-weight="700" letter-spacing="4"
+        fill="url(#goldGrad)">FUSION</text>
+
+  <text x="250" y="340" text-anchor="middle"
+        font-family="'Segoe UI', Arial, sans-serif"
+        font-size="33" font-weight="700" letter-spacing="3.5"
+        fill="#f7f3ea">UNISEX SALON</text>
+
+  <!-- Divider Line -->
+  <line x1="92" y1="358" x2="408" y2="358" stroke="url(#goldGrad)" stroke-width="1.2" stroke-opacity="0.6"/>
+
+  <!-- Tagline -->
+  <text x="250" y="388" text-anchor="middle"
+        font-family="'Segoe UI', Arial, sans-serif"
+        font-size="21" font-weight="700" letter-spacing="2.2"
+        fill="url(#goldGrad)">HAIR | SKIN | NAILS | MAKEUP</text>
+</svg>

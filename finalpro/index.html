@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusion Unisex Salon | Luxury Hair, Skin, Nails &amp; Makeup — Bommasandra</title>
+  <meta name="description" content="Fusion Unisex Salon in Bommasandra &amp; Bommasandra Circle. Book precision haircuts, royal grooming combos, radiance facials, hair spa, nails &amp; makeup with live slot scheduling." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90">
+
+  <!-- Top Announcement Strip -->
+  <div class="top-strip py-2 px-3 text-center">
+    <div class="container d-flex flex-wrap justify-content-center justify-content-md-between align-items-center gap-2 small">
+      <div class="d-flex align-items-center gap-2 text-champagne">
+        <i class="bi bi-clock-fill text-gold"></i>
+        <span>Open Daily: <strong>8:00 AM – 8:00 PM</strong></span>
+        <span class="d-none d-sm-inline text-gold-muted">|</span>
+        <span class="d-none d-sm-inline">Ladies' Lounge (Main Branch): <strong class="text-rose-gold">11:00 AM – 6:00 PM</strong></span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <a href="tel:+919945088457" class="strip-link">
+          <i class="bi bi-telephone-fill text-gold me-1"></i> Inquiries: <strong>Ravi Kumar (+91 99450 88457)</strong>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark sticky-top luxury-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+        <img src="assets/fusion-logo.svg" alt="Fusion Unisex Salon Logo" width="46" height="46" class="brand-emblem rounded-circle" />
+        <div class="d-flex flex-column lh-1">
+          <span class="brand-title">FUSION</span>
+          <span class="brand-sub">UNISEX SALON</span>
+        </div>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="btn btn-outline-gold btn-sm position-relative text-nowrap" id="openMyBookingsBtn" data-bs-toggle="modal" data-bs-target="#myBookingsModal">
+          <i class="bi bi-calendar2-check me-1"></i>
+          <span class="d-none d-sm-inline">My Slots</span>
+          <span class="badge rounded-pill bg-gold text-dark ms-1" id="myBookingsCount">0</span>
+        </button>
+        <a href="#booking" class="btn btn-gold btn-sm fw-semibold d-none d-md-inline-flex align-items-center gap-1 text-nowrap">
+          <i class="bi bi-scissors"></i> Book Now
+        </a>
+        <button class="navbar-toggler border-gold ms-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2 gap-xl-3">
+          <li class="nav-item"><a class="nav-link" href="#combos">Combo Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ladies-lounge">Ladies' Lounge</a></li>
+          <li class="nav-item"><a class="nav-link" href="#branches">Branches &amp; Stylists</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Slot Booking</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero" class="hero-section position-relative overflow-hidden">
+    <div class="hero-glow hero-glow-left"></div>
+    <div class="hero-glow hero-glow-right"></div>
+    <div class="container py-5 position-relative z-2">
+      <div class="row align-items-center g-5 py-lg-4">
+        <div class="col-lg-7">
+          <div class="d-inline-flex align-items-center gap-2 pill-badge mb-3">
+            <span class="pulse-dot"></span>
+            <span>Bommasandra Main &amp; Bommasandra Circle</span>
+          </div>
+          <h1 class="display-4 fw-bold hero-heading mb-3">
+            Where Precision Grooming Meets <span class="text-gold-gradient">Timeless Luxury</span>
+          </h1>
+          <p class="lead text-champagne-muted mb-4">
+            Welcome to <strong class="text-champagne">Fusion Unisex Salon</strong> — Bommasandra's signature destination for bespoke haircuts, beard artistry, radiant facials, nourishing hair spas, nails, and glamour makeup.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="#booking" class="btn btn-gold btn-lg px-4 py-3 fw-semibold shadow-gold">
+              <i class="bi bi-calendar-plus me-2"></i>Reserve Your Time Slot
+            </a>
+            <a href="#combos" class="btn btn-outline-gold btn-lg px-4 py-3">
+              <i class="bi bi-stars me-2"></i>₹605 Grooming Combo
+            </a>
+          </div>
+
+          <div class="row g-3 pt-2">
+            <div class="col-6 col-sm-4">
+              <div class="hero-stat-card">
+                <div class="text-gold fw-bold fs-5">2 Branches</div>
+                <div class="small text-muted-light">Bommasandra &amp; Circle</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-4">
+              <div class="hero-stat-card">
+                <div class="text-gold fw-bold fs-5">8 AM – 8 PM</div>
+                <div class="small text-muted-light">Open All 7 Days</div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-4">
+              <div class="hero-stat-card">
+                <div class="text-rose-gold fw-bold fs-5">11 AM – 6 PM</div>
+                <div class="small text-muted-light">Ladies @ Main Branch</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Official Emblem Showcase & Live Quick Card -->
+        <div class="col-lg-5">
+          <div class="luxury-crest-card p-4 p-md-5 text-center">
+            <div class="crest-wrapper mx-auto mb-3">
+              <img src="assets/fusion-logo.svg" alt="Fusion Unisex Salon Official Emblem: Hair, Skin, Nails, Makeup" class="w-100 h-100 rounded-circle" />
+            </div>
+
+            <div class="d-flex justify-content-center gap-2 flex-wrap mb-3">
+              <span class="badge-chip"><i class="bi bi-check-circle-fill text-gold me-1"></i>Instant Slot Assignment</span>
+              <span class="badge-chip"><i class="bi bi-hourglass-split text-gold me-1"></i>Live Time Estimator</span>
+            </div>
+            <p class="small text-muted-light mb-3">
+              Need help choosing a treatment or bridal slot? Speak directly with our salon desk.
+            </p>
+            <a href="tel:+919945088457" class="btn btn-outline-gold w-100">
+              <i class="bi bi-telephone-outbound me-2"></i>Call Ravi Kumar • 99450 88457
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Signature Combo Offers Section -->
+  <section id="combos" class="py-5 section-darker">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="section-kicker">Curated Value Packages</span>
+        <h2 class="section-title">Signature <span class="text-gold-gradient">Combo Offers</span></h2>
+        <p class="section-subtitle mx-auto">Complete head-to-toe grooming and radiant glow experiences crafted for unbeatable value.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Men's Classic Combo (Exact from attached card) -->
+        <div class="col-lg-6">
+          <div class="combo-card h-100 p-4 p-md-5 position-relative">
+            <div class="combo-ribbon">BESTSELLER • 5 SERVICES</div>
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <div>
+                <span class="text-uppercase small text-gold fw-semibold letter-spacing-1">Men's All-in-One Package</span>
+                <h3 class="h2 font-serif text-champagne mt-1 mb-0">The Fusion Classic Grooming Combo</h3>
+              </div>
+              <div class="price-pill">
+                <span class="currency">₹</span>605<span class="small fw-normal">/-</span>
+              </div>
+            </div>
+            <p class="text-muted-light mb-4">
+              Our signature 5-step grooming ritual from the salon menu card — sharp haircut, soothing shave, relaxing head massage, brightening de-tan, and refreshing wash.
+            </p>
+
+            <ul class="combo-breakdown list-unstyled mb-4">
+              <li><span><i class="bi bi-scissors text-gold me-2"></i>Stylish Haircut</span><span class="text-gold fw-semibold">₹99/-</span></li>
+              <li><span><i class="bi bi-droplet-half text-gold me-2"></i>Clean Shave</span><span class="text-gold fw-semibold">₹59/-</span></li>
+              <li><span><i class="bi bi-magic text-gold me-2"></i>Relaxing Head Massage</span><span class="text-gold fw-semibold">₹149/-</span></li>
+              <li><span><i class="bi bi-brightness-high text-gold me-2"></i>Face De-Tan</span><span class="text-gold fw-semibold">₹249/-</span></li>
+              <li><span><i class="bi bi-water text-gold me-2"></i>Refreshing Hair Wash</span><span class="text-gold fw-semibold">₹49/-</span></li>
+              <li class="combo-total-row"><span><strong>Combo Total</strong> <small class="text-muted-light">(Est. 90 mins)</small></span><span class="text-gold fs-5 fw-bold">₹605/-</span></li>
+            </ul>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-auto">
+              <span class="small text-muted-light"><i class="bi bi-geo-alt text-gold me-1"></i>Available at Both Branches (8 AM – 8 PM)</span>
+              <button type="button" class="btn btn-gold px-4 quick-book-btn" data-service-id="combo-royal-grooming" data-gender="men">
+                Book This Combo <i class="bi bi-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Women's Exclusive Combo -->
+        <div class="col-lg-6">
+          <div class="combo-card combo-card-rose h-100 p-4 p-md-5 position-relative">
+            <div class="combo-ribbon combo-ribbon-rose">LADIES' EXCLUSIVE • SAVE ₹300+</div>
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <div>
+                <span class="text-uppercase small text-rose-gold fw-semibold letter-spacing-1">Women's Pamper &amp; Radiance</span>
+                <h3 class="h2 font-serif text-champagne mt-1 mb-0">Empress Glow &amp; Pamper Combo</h3>
+              </div>
+              <div class="price-pill price-pill-rose">
+                <span class="currency">₹</span>1,599<span class="small fw-normal">/-</span>
+              </div>
+            </div>
+            <p class="text-muted-light mb-4">
+              Designed exclusively for women seeking luminous skin and velvety hair in one serene session with our dedicated female specialists.
+            </p>
+
+            <ul class="combo-breakdown list-unstyled mb-4">
+              <li><span><i class="bi bi-stars text-rose-gold me-2"></i>Luxe Radiance Facial</span><span class="text-rose-gold fw-semibold">Reg. ₹1,000/-</span></li>
+              <li><span><i class="bi bi-gem text-rose-gold me-2"></i>Velvet Nourishing Hair Spa</span><span class="text-rose-gold fw-semibold">Reg. ₹700/-</span></li>
+              <li><span><i class="bi bi-eye text-rose-gold me-2"></i>Eyebrow Threading &amp; Upper Lip</span><span class="text-rose-gold fw-semibold">Complimentary</span></li>
+              <li class="combo-total-row"><span><strong>Combo Total</strong> <small class="text-muted-light">(Est. 105 mins)</small></span><span class="text-rose-gold fs-5 fw-bold">₹1,599/-</span></li>
+            </ul>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-auto">
+              <span class="small text-rose-gold"><i class="bi bi-shield-check me-1"></i>Main Branch Only • 11 AM – 6 PM (Mamatha / Manu)</span>
+              <button type="button" class="btn btn-rose-gold px-4 quick-book-btn" data-service-id="women-bridal-glow-combo" data-gender="women">
+                Book Ladies' Combo <i class="bi bi-arrow-right ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Services Menu -->
+  <section id="services" class="py-5">
+    <div class="container py-3">
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
+        <div>
+          <span class="section-kicker">Artistry &amp; Transparent Pricing</span>
+          <h2 class="section-title mb-1">Our Salon <span class="text-gold-gradient">Services Menu</span></h2>
+          <p class="text-muted-light mb-0">Select any services below to automatically calculate your session duration and find matching slots.</p>
+        </div>
+        <div class="selected-counter-pill" id="menuSelectionBanner">
+          <i class="bi bi-bag-check-fill text-gold me-2"></i>
+          <span id="menuSelectedSummary">0 services selected</span>
+          <a href="#booking" class="ms-2 text-gold fw-semibold text-decoration-none">Go to Slots <i class="bi bi-arrow-down-short"></i></a>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs d-flex flex-wrap gap-2 mb-4" role="tablist" aria-label="Service Categories">
+        <button class="filter-tab active" data-filter="all" type="button">All Services</button>
+        <button class="filter-tab" data-filter="hair" type="button"><i class="bi bi-scissors me-1"></i>Hair &amp; Colour</button>
+        <button class="filter-tab" data-filter="skin" type="button"><i class="bi bi-brightness-high me-1"></i>Skin &amp; Facials</button>
+        <button class="filter-tab" data-filter="grooming" type="button"><i class="bi bi-person-badge me-1"></i>Beard &amp; Men's Combos</button>
+        <button class="filter-tab filter-tab-rose" data-filter="women" type="button"><i class="bi bi-gem me-1"></i>Women's Exclusive</button>
+        <button class="filter-tab filter-tab-rose" data-filter="nails-makeup" type="button"><i class="bi bi-palette me-1"></i>Nails &amp; Makeup</button>
+      </div>
+
+      <!-- Services Grid populated by JS -->
+      <div class="row g-4" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Dedicated Ladies' Lounge Spotlight -->
+  <section id="ladies-lounge" class="py-5 ladies-lounge-section">
+    <div class="container py-3">
+      <div class="lounge-banner p-4 p-md-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <span class="badge bg-rose-soft text-rose-gold border border-rose-subtle px-3 py-2 mb-3">
+              <i class="bi bi-flower1 me-1"></i> Exclusive Women's Sanctuary
+            </span>
+            <h2 class="font-serif display-6 text-champagne mb-3">
+              Dedicated Ladies' Hair, Skin, Nails &amp; Makeup Studio
+            </h2>
+            <p class="text-muted-light mb-4">
+              For complete comfort, privacy, and personalized care, all female grooming, beauty, nail, and makeup services are exclusively hosted at our <strong class="text-champagne">Bommasandra Main Branch</strong> every day from <strong class="text-rose-gold">11:00 AM to 6:00 PM</strong>, personally attended by <strong class="text-gold">Mamatha</strong> or <strong class="text-gold">Manu</strong>.
+            </p>
+            <div class="row g-3">
+              <div class="col-sm-6 col-md-4">
+                <div class="lounge-feature"><i class="bi bi-scissors text-rose-gold me-2"></i>Feather &amp; Layer Cuts</div>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <div class="lounge-feature"><i class="bi bi-stars text-rose-gold me-2"></i>Glow Facials &amp; De-Tan</div>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <div class="lounge-feature"><i class="bi bi-droplet text-rose-gold me-2"></i>Hair Spa &amp; Straightening</div>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <div class="lounge-feature"><i class="bi bi-palette text-rose-gold me-2"></i>Party &amp; Bridal Makeup</div>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <div class="lounge-feature"><i class="bi bi-gem text-rose-gold me-2"></i>Gel Nails &amp; Manicure</div>
+              </div>
+              <div class="col-sm-6 col-md-4">
+                <div class="lounge-feature"><i class="bi bi-eye text-rose-gold me-2"></i>Threading &amp; Silk Wax</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <div class="lounge-cta-box p-4 text-start">
+              <div class="small text-uppercase text-rose-gold fw-semibold mb-1">Ladies' Booking Window</div>
+              <div class="fs-4 font-serif text-champagne fw-bold mb-2">11:00 AM – 6:00 PM</div>
+              <div class="small text-muted-light mb-3">
+                <i class="bi bi-geo-alt-fill text-gold me-1"></i> Bommasandra Main Branch<br />
+                <i class="bi bi-person-heart text-gold me-1"></i> Specialists: Mamatha &amp; Manu
+              </div>
+              <button type="button" class="btn btn-rose-gold w-100 fw-semibold" id="bookWomenJumpBtn">
+                <i class="bi bi-calendar-heart me-2"></i>Book Ladies' Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branches & Master Stylists -->
+  <section id="branches" class="py-5 section-darker">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="section-kicker">Two Convenient Locations</span>
+        <h2 class="section-title">Branches &amp; <span class="text-gold-gradient">Master Stylists</span></h2>
+        <p class="section-subtitle mx-auto">Choose your preferred Bommasandra branch and meet the dedicated professionals ready to style you.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Bommasandra Main Branch -->
+        <div class="col-lg-6">
+          <div class="branch-card h-100 p-4 p-md-5 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <div>
+                <span class="badge bg-gold text-dark fw-semibold mb-2">MAIN BRANCH • UNISEX</span>
+                <h3 class="font-serif h3 text-champagne mb-1">Bommasandra (Main Branch)</h3>
+                <p class="small text-muted-light mb-0"><i class="bi bi-clock text-gold me-1"></i> Open 8:00 AM – 8:00 PM | Ladies: 11:00 AM – 6:00 PM</p>
+              </div>
+              <a href="https://maps.app.goo.gl/1pSzyuE2WT8d3PCd9" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
+                <i class="bi bi-geo-alt-fill me-1"></i> Google Maps
+              </a>
+            </div>
+
+            <div class="alert-luxury-rose mb-4">
+              <i class="bi bi-info-circle-fill text-rose-gold me-2"></i>
+              <span><strong>Unisex Hub:</strong> All Men's &amp; Women's services are available here.</span>
+            </div>
+
+            <h4 class="small text-uppercase text-gold letter-spacing-1 mb-3">Stylists at Main Branch</h4>
+            <div class="row g-3 mb-4">
+              <!-- Mamatha -->
+              <div class="col-sm-6">
+                <div class="stylist-mini-card p-3 h-100">
+                  <div class="d-flex align-items-center gap-3 mb-2">
+                    <div class="stylist-avatar">M</div>
+                    <div>
+                      <div class="fw-bold text-champagne">Mamatha</div>
+                      <div class="x-small text-gold">Unisex &amp; Ladies' Specialist</div>
+                    </div>
+                  </div>
+                  <p class="x-small text-muted-light mb-2">Expert in Ladies' hair, bridal/party makeup, facials &amp; precision styling.</p>
+                  <div class="d-flex justify-content-between align-items-center pt-2 border-top border-gold-subtle">
+                    <a href="tel:+919916069976" class="x-small text-champagne text-decoration-none">
+                      <i class="bi bi-telephone text-gold me-1"></i>99160 69976
+                    </a>
+                    <button type="button" class="btn btn-link btn-sm text-gold p-0 text-decoration-none select-stylist-jump" data-branch="main" data-stylist="mamatha">
+                      Book <i class="bi bi-chevron-right"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Manu -->
+              <div class="col-sm-6">
+                <div class="stylist-mini-card p-3 h-100">
+                  <div class="d-flex align-items-center gap-3 mb-2">
+                    <div class="stylist-avatar">MN</div>
+                    <div>
+                      <div class="fw-bold text-champagne">Manu</div>
+                      <div class="x-small text-gold">Master Stylist &amp; Colourist</div>
+                    </div>
+                  </div>
+                  <p class="x-small text-muted-light mb-2">Specialist in straightening, hair colouring, modern cuts &amp; unisex care.</p>
+                  <div class="d-flex justify-content-between align-items-center pt-2 border-top border-gold-subtle">
+                    <span class="x-small text-muted-light"><i class="bi bi-building text-gold me-1"></i>Main Branch Desk</span>
+                    <button type="button" class="btn btn-link btn-sm text-gold p-0 text-decoration-none select-stylist-jump" data-branch="main" data-stylist="manu">
+                      Book <i class="bi bi-chevron-right"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-gold w-100 mt-auto select-branch-jump" data-branch="main">
+              Select Main Branch for Booking
+            </button>
+          </div>
+        </div>
+
+        <!-- Bommasandra Circle Branch -->
+        <div class="col-lg-6">
+          <div class="branch-card h-100 p-4 p-md-5 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <div>
+                <span class="badge bg-dark border border-gold text-gold fw-semibold mb-2">CIRCLE BRANCH • MEN'S STUDIO</span>
+                <h3 class="font-serif h3 text-champagne mb-1">Bommasandra Circle Branch</h3>
+                <p class="small text-muted-light mb-0"><i class="bi bi-clock text-gold me-1"></i> Open Daily: 8:00 AM – 8:00 PM</p>
+              </div>
+              <a href="https://maps.app.goo.gl/8yEQGp4HTLYZ1DTF9" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
+                <i class="bi bi-geo-alt-fill me-1"></i> Google Maps
+              </a>
+            </div>
+
+            <div class="alert-luxury-gold mb-4">
+              <i class="bi bi-scissors text-gold me-2"></i>
+              <span><strong>Men's Express Grooming:</strong> Haircuts, beard trims, ₹605 Combo, facials &amp; hair spa. <em>(Ladies' services hosted at Main Branch.)</em></span>
+            </div>
+
+            <h4 class="small text-uppercase text-gold letter-spacing-1 mb-3">Stylist at Bommasandra Circle</h4>
+            <div class="stylist-mini-card p-3 mb-4">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <div class="stylist-avatar">K</div>
+                <div>
+                  <div class="fw-bold text-champagne">Kaleem</div>
+                  <div class="x-small text-gold">Lead Men's Grooming Specialist</div>
+                </div>
+              </div>
+              <p class="x-small text-muted-light mb-2">Known for crisp fades, royal shaves, relaxing head massages, and fast, attentive service exclusively at Bommasandra Circle.</p>
+              <div class="d-flex justify-content-between align-items-center pt-2 border-top border-gold-subtle">
+                <a href="tel:+919690191806" class="x-small text-champagne text-decoration-none">
+                  <i class="bi bi-telephone text-gold me-1"></i>96901 91806
+                </a>
+                <button type="button" class="btn btn-link btn-sm text-gold p-0 text-decoration-none select-stylist-jump" data-branch="circle" data-stylist="kaleem">
+                  Book with Kaleem <i class="bi bi-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-outline-gold w-100 mt-auto select-branch-jump" data-branch="circle">
+              Select Bommasandra Circle Branch
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smart Slot-Based Booking Engine -->
+  <section id="booking" class="py-5">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="section-kicker">Real-Time Duration &amp; Slot Assignment</span>
+        <h2 class="section-title">Book Your <span class="text-gold-gradient">Salon Slot</span></h2>
+        <p class="section-subtitle mx-auto">Pick your services and preferred time — we automatically compute total service time and assign an available conflict-free window.</p>
+      </div>
+
+      <div class="row g-4 align-items-start">
+        <!-- Left Column: Multi-Step Booking Builder -->
+        <div class="col-lg-8">
+          <form id="bookingForm" class="booking-panel p-4 p-md-5" novalidate>
+
+            <!-- Step 1: Guest Category & Branch -->
+            <div class="booking-step mb-4 pb-4 border-bottom border-gold-subtle">
+              <div class="step-header mb-3">
+                <span class="step-num">01</span>
+                <div>
+                  <h3 class="h5 font-serif text-champagne mb-0">Guest Type &amp; Branch Selection</h3>
+                  <small class="text-muted-light">Branch availability and operating hours adapt automatically.</small>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-5">
+                  <label class="form-label small text-gold fw-semibold">Service For</label>
+                  <div class="btn-group w-100" role="group" aria-label="Customer Gender">
+                    <input type="radio" class="btn-check" name="genderRadio" id="genderMen" value="men" checked />
+                    <label class="btn btn-toggle-gold py-2" for="genderMen">
+                      <i class="bi bi-person me-1"></i> Men
+                    </label>
+
+                    <input type="radio" class="btn-check" name="genderRadio" id="genderWomen" value="women" />
+                    <label class="btn btn-toggle-rose py-2" for="genderWomen">
+                      <i class="bi bi-person-standing-dress me-1"></i> Women
+                    </label>
+                  </div>
+                </div>
+
+                <div class="col-md-7">
+                  <label class="form-label small text-gold fw-semibold">Select Branch</label>
+                  <div class="row g-2">
+                    <div class="col-6">
+                      <input type="radio" class="btn-check" name="branchRadio" id="branchMain" value="main" checked />
+                      <label class="btn btn-toggle-gold w-100 py-2 text-start px-3" for="branchMain">
+                        <div class="fw-semibold small">Bommasandra Main</div>
+                        <div class="xx-small opacity-75">Mamatha &amp; Manu • Unisex</div>
+                      </label>
+                    </div>
+                    <div class="col-6">
+                      <input type="radio" class="btn-check" name="branchRadio" id="branchCircle" value="circle" />
+                      <label class="btn btn-toggle-gold w-100 py-2 text-start px-3" for="branchCircle" id="branchCircleLabel">
+                        <div class="fw-semibold small">Bommasandra Circle</div>
+                        <div class="xx-small opacity-75">Kaleem • Men Only</div>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Dynamic Rule Notice -->
+              <div id="branchRuleAlert" class="mt-3 d-none"></div>
+            </div>
+
+            <!-- Step 2: Select Services -->
+            <div class="booking-step mb-4 pb-4 border-bottom border-gold-subtle">
+              <div class="step-header mb-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="step-num">02</span>
+                  <div>
+                    <h3 class="h5 font-serif text-champagne mb-0">Select Services</h3>
+                    <small class="text-muted-light">Choose one or multiple services — total time &amp; INR update live.</small>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-link btn-sm text-muted-light text-decoration-none p-0" id="clearServicesBtn">
+                  <i class="bi bi-x-circle me-1"></i>Clear All
+                </button>
+              </div>
+
+              <div class="row g-2" id="bookingServiceSelector"></div>
+            </div>
+
+            <!-- Step 3: Stylist & Date -->
+            <div class="booking-step mb-4 pb-4 border-bottom border-gold-subtle">
+              <div class="step-header mb-3">
+                <span class="step-num">03</span>
+                <div>
+                  <h3 class="h5 font-serif text-champagne mb-0">Choose Stylist &amp; Date</h3>
+                  <small class="text-muted-light">Pick a specialist at your selected branch and your preferred date.</small>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label small text-gold fw-semibold" for="stylistSelect">Preferred Stylist</label>
+                  <div id="stylistPillGroup" class="d-flex flex-wrap gap-2" role="group" aria-label="Preferred Stylist"></div>
+                  <select class="form-select luxury-input d-none" id="stylistSelect" aria-hidden="true"></select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small text-gold fw-semibold" for="bookingDateInput">Appointment Date</label>
+                  <input type="date" class="form-control luxury-input" id="bookingDateInput" required />
+                </div>
+              </div>
+
+              <!-- Quick Date Chips -->
+              <div class="d-flex flex-wrap gap-2 mt-3" id="quickDateChips"></div>
+            </div>
+
+            <!-- Step 4: Intelligent Time Slot Grid -->
+            <div class="booking-step mb-4 pb-4 border-bottom border-gold-subtle">
+              <div class="step-header mb-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="step-num">04</span>
+                  <div>
+                    <h3 class="h5 font-serif text-champagne mb-0">Assigned Time Slot</h3>
+                    <small class="text-muted-light" id="slotWindowHint">Select services to see slots fitting your total duration.</small>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-outline-gold btn-sm" id="autoAssignSlotBtn">
+                  <i class="bi bi-lightning-charge-fill me-1"></i>Auto-Assign Earliest Slot
+                </button>
+              </div>
+
+              <!-- Slot Legend -->
+              <div class="d-flex flex-wrap gap-3 mb-3 x-small text-muted-light">
+                <span><span class="legend-dot legend-available"></span> Available</span>
+                <span><span class="legend-dot legend-selected"></span> Your Assigned Slot</span>
+                <span><span class="legend-dot legend-booked"></span> Already Booked</span>
+                <span><span class="legend-dot legend-overflow"></span> Exceeds Closing Time</span>
+              </div>
+
+              <div class="slot-grid" id="timeSlotGrid"></div>
+              <div id="assignedSlotBanner" class="assigned-slot-banner mt-3 d-none"></div>
+            </div>
+
+            <!-- Step 5: Customer Details -->
+            <div class="booking-step">
+              <div class="step-header mb-3">
+                <span class="step-num">05</span>
+                <div>
+                  <h3 class="h5 font-serif text-champagne mb-0">Your Contact Details</h3>
+                  <small class="text-muted-light">We'll generate your instant appointment pass and booking reference.</small>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label small text-gold fw-semibold" for="customerName">Full Name *</label>
+                  <input type="text" class="form-control luxury-input" id="customerName" placeholder="e.g. Aarav Sharma" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small text-gold fw-semibold" for="customerPhone">Mobile Number *</label>
+                  <input type="tel" class="form-control luxury-input" id="customerPhone" placeholder="10-digit mobile number" maxlength="10" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label small text-gold fw-semibold" for="customerNotes">Style Notes / Special Hair Colour Request (Optional)</label>
+                  <input type="text" class="form-control luxury-input" id="customerNotes" placeholder="e.g. Low fade, burgundy highlights, sensitive skin..." />
+                </div>
+              </div>
+
+              <div id="bookingFormError" class="alert alert-danger mt-3 d-none py-2 small"></div>
+
+              <div class="mt-4 d-grid d-sm-flex gap-3">
+                <button type="submit" class="btn btn-gold btn-lg px-5 fw-bold flex-grow-1">
+                  <i class="bi bi-check2-circle me-2"></i>Confirm &amp; Lock Slot
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Column: Live Sticky Summary Ticket -->
+        <div class="col-lg-4">
+          <div class="summary-ticket p-4 sticky-summary">
+            <div class="d-flex justify-content-between align-items-center pb-3 mb-3 border-bottom border-gold-subtle">
+              <div>
+                <span class="x-small text-uppercase text-gold fw-semibold letter-spacing-1">Live Estimate</span>
+                <h3 class="h5 font-serif text-champagne mb-0">Appointment Summary</h3>
+              </div>
+              <i class="bi bi-ticket-perforated fs-3 text-gold"></i>
+            </div>
+
+            <div class="summary-meta mb-3">
+              <div class="summary-row">
+                <span class="text-muted-light">Guest</span>
+                <span class="fw-semibold text-champagne" id="summaryGender">Men</span>
+              </div>
+              <div class="summary-row">
+                <span class="text-muted-light">Branch</span>
+                <span class="fw-semibold text-champagne text-end" id="summaryBranch">Bommasandra (Main Branch)</span>
+              </div>
+              <div class="summary-row">
+                <span class="text-muted-light">Stylist</span>
+                <span class="fw-semibold text-gold" id="summaryStylist">Any Available</span>
+              </div>
+              <div class="summary-row">
+                <span class="text-muted-light">Date</span>
+                <span class="fw-semibold text-champagne" id="summaryDate">—</span>
+              </div>
+              <div class="summary-row">
+                <span class="text-muted-light">Assigned Slot</span>
+                <span class="fw-semibold text-gold text-end" id="summarySlot">Not picked yet</span>
+              </div>
+            </div>
+
+            <div class="border-top border-bottom border-gold-subtle py-3 mb-3">
+              <div class="small text-gold fw-semibold mb-2">Selected Services (<span id="summaryCount">0</span>)</div>
+              <div id="summaryServiceList" class="small text-muted-light">
+                No services added yet. Pick from the menu or Step 02.
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="text-muted-light small"><i class="bi bi-hourglass-split text-gold me-1"></i>Est. Total Time</span>
+              <span class="fw-bold text-champagne" id="summaryDuration">0 mins</span>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="text-champagne fw-semibold">Estimated Total</span>
+              <span class="fs-3 fw-bold text-gold font-serif" id="summaryTotal">₹0</span>
+            </div>
+
+            <div id="summaryColourDisclaimer" class="x-small text-gold-muted bg-dark-subtle-box p-2 rounded mb-3 d-none">
+              <i class="bi bi-info-circle me-1"></i> Special hair colours &amp; fashion shades may vary in final pricing after stylist consultation.
+            </div>
+
+            <div class="x-small text-muted-light text-center pt-2 border-top border-gold-subtle">
+              Questions? Call <strong>Ravi Kumar</strong> at <a href="tel:+919945088457" class="text-gold text-decoration-none">+91 99450 88457</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="luxury-footer py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="assets/fusion-logo.svg" alt="Fusion Unisex Salon" width="40" height="40" class="rounded-circle" />
+            <span class="brand-title fs-4">FUSION</span>
+            <span class="badge bg-gold text-dark">UNISEX SALON</span>
+          </div>
+          <p class="small text-muted-light mb-3">
+            Hair • Skin • Nails • Makeup. Modern grooming and luxury beauty care across two Bommasandra locations.
+          </p>
+          <p class="small text-champagne mb-1">
+            <i class="bi bi-telephone-fill text-gold me-2"></i>
+            General Queries: <a href="tel:+919945088457" class="text-gold text-decoration-none fw-semibold">Ravi Kumar (99450 88457)</a>
+          </p>
+          <p class="small text-muted-light mb-0">
+            <i class="bi bi-clock text-gold me-2"></i> Daily: 8:00 AM – 8:00 PM | Ladies: 11:00 AM – 6:00 PM (Main Branch)
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h5 class="font-serif text-gold h6 mb-3">Bommasandra (Main Branch)</h5>
+          <p class="small text-muted-light mb-2">Full Unisex Salon • Men &amp; Women (11 AM – 6 PM)</p>
+          <p class="small text-champagne mb-2">Stylists: <strong>Mamatha</strong> (<a href="tel:+919916069976" class="text-gold text-decoration-none">99160 69976</a>) &amp; <strong>Manu</strong></p>
+          <a href="https://maps.app.goo.gl/1pSzyuE2WT8d3PCd9" target="_blank" rel="noopener noreferrer" class="small text-gold text-decoration-none">
+            <i class="bi bi-geo-alt-fill me-1"></i> Open Main Branch on Google Maps <i class="bi bi-box-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h5 class="font-serif text-gold h6 mb-3">Bommasandra Circle Branch</h5>
+          <p class="small text-muted-light mb-2">Men's Grooming Studio • Hair, Beard, Combos &amp; Skin</p>
+          <p class="small text-champagne mb-2">Stylist: <strong>Kaleem</strong> (<a href="tel:+919690191806" class="text-gold text-decoration-none">96901 91806</a>)</p>
+          <a href="https://maps.app.goo.gl/8yEQGp4HTLYZ1DTF9" target="_blank" rel="noopener noreferrer" class="small text-gold text-decoration-none">
+            <i class="bi bi-geo-alt-fill me-1"></i> Open Circle Branch on Google Maps <i class="bi bi-box-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="border-top border-gold-subtle mt-4 pt-4 d-flex flex-wrap justify-content-between align-items-center gap-2 small text-muted-light">
+        <span>© <span id="footerYear">2026</span> Fusion Unisex Salon, Bommasandra. All rights reserved.</span>
+        <span>All prices in INR (₹).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick-Summary Bar -->
+  <div class="mobile-sticky-bar d-lg-none" id="mobileStickyBar">
+    <div class="d-flex justify-content-between align-items-center gap-2">
+      <div>
+        <div class="x-small text-gold fw-semibold" id="mobileStickyMeta">0 services • 0 mins</div>
+        <div class="fw-bold text-champagne" id="mobileStickyTotal">₹0</div>
+      </div>
+      <a href="#booking" class="btn btn-gold btn-sm fw-bold px-3">
+        Pick Time Slot <i class="bi bi-arrow-right ms-1"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Confirmation Ticket Modal -->
+  <div class="modal fade" id="bookingSuccessModal" tabindex="-1" aria-labelledby="bookingSuccessLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content luxury-modal">
+        <div class="modal-header border-bottom border-gold-subtle">
+          <div>
+            <span class="x-small text-uppercase text-gold letter-spacing-1">Slot Confirmed</span>
+            <h5 class="modal-title font-serif text-champagne" id="bookingSuccessLabel">Your Fusion Salon Pass</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="confirmationPassBody"></div>
+        <div class="modal-footer border-top border-gold-subtle d-flex flex-wrap gap-2">
+          <a href="#" target="_blank" rel="noopener noreferrer" id="whatsappConfirmLink" class="btn btn-success flex-grow-1">
+            <i class="bi bi-whatsapp me-1"></i> Share via WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline-gold" onclick="window.print()">
+            <i class="bi bi-printer me-1"></i> Print
+          </button>
+          <button type="button" class="btn btn-gold" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- My Bookings Modal -->
+  <div class="modal fade" id="myBookingsModal" tabindex="-1" aria-labelledby="myBookingsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content luxury-modal">
+        <div class="modal-header border-bottom border-gold-subtle">
+          <div>
+            <span class="x-small text-uppercase text-gold letter-spacing-1">Your Scheduled Visits</span>
+            <h5 class="modal-title font-serif text-champagne" id="myBookingsModalLabel">Booked Slots</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="myBookingsBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3 mb-5 mb-lg-0" style="z-index: 1090;">
+    <div id="salonToast" class="toast luxury-toast" role="alert" aria-live="polite" aria-atomic="true">
+      <div class="d-flex align-items-center p-3 gap-2">
+        <i class="bi bi-stars text-gold fs-5"></i>
+        <div class="toast-body p-0 small text-champagne" id="salonToastText">Updated!</div>
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- App Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
